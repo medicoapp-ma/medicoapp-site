@@ -1,4 +1,4 @@
-Copyright © 2026 Atlasline LLC. All rights reserved.
+Copyright © 2026 LONE STAR SARL. All rights reserved.
 
 The source code, design, visual identity, text and original assets in this
 repository are proprietary. No permission is granted to reproduce, distribute,
