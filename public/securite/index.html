@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="fr-MA" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Données médicales locales et sauvegardes chiffrées — MedicoApp</title>
+<meta name="description" content="Stockage local des dossiers patients, chiffrement, sauvegardes .medbackup et fiche de secours : les protections de MedicoApp et leurs limites.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://medicoapp.ma/securite/">
+<meta name="theme-color" content="#0B2239">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png">
+  <link rel="alternate icon" href="/assets/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/inter-display-600.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/inter-400.woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_MA">
+<meta property="og:site_name" content="MedicoApp">
+<meta property="og:title" content="Données médicales locales et sauvegardes chiffrées — MedicoApp">
+<meta property="og:description" content="Stockage local des dossiers patients, chiffrement, sauvegardes .medbackup et fiche de secours : les protections de MedicoApp et leurs limites.">
+<meta property="og:url" content="https://medicoapp.ma/securite/">
+<meta property="og:image" content="https://medicoapp.ma/assets/social-card.png?v=449f2fa1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MedicoApp, logiciel Windows pour médecins">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/styles.css?v=0fc6f05b">
+<script src="/script.js?v=7c58b0d7" defer></script>
+</head>
+<body class="">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top" data-top>
+  <div class="wrap top__in">
+    <a class="logo" href="/" aria-label="MedicoApp, retour à l’accueil"><img src="/assets/medicoapp-mark.svg" width="34" height="34" alt=""><span>MedicoApp</span></a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="/fonctionnalites/">Fonctionnalités</a>
+      <a href="/medicosecretaire/">MedicoSecrétaire</a>
+      <a href="/securite/" aria-current="page">Sécurité</a>
+      <a href="/aide/">Aide</a>
+    </nav>
+    <a class="btn btn--primary btn--sm top__cta" href="mailto:contact@medicoapp.ma">Nous contacter</a>
+    <button class="top__menu" type="button" aria-controls="nav" aria-expanded="false" data-menu><span class="top__bars" aria-hidden="true"></span><span class="sr">Menu</span></button>
+  </div>
+</header>
+<main id="contenu" tabindex="-1">
+<section class="page-head" aria-labelledby="page-t">
+  <div class="wrap">
+    <h1 id="page-t">Vos dossiers restent au cabinet.</h1>
+    <p class="lede">Vos données médicales restent sous votre contrôle. MedicoApp les enregistre et les chiffre sur votre ordinateur&nbsp;; l’éditeur n’héberge aucun dossier patient.</p>
+  </div>
+</section>
+<section class="band band--tight" aria-labelledby="ou-t">
+  <div class="wrap">
+    <h2 id="ou-t" class="sr">Où sont vos données</h2>
+<div class="vault">
+  <div class="vault__pc">
+    <p class="vault__label"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg> L’ordinateur du cabinet</p>
+    <ul>
+      <li><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg><span><b>Données cliniques chiffrées</b> patients, consultations, documents</span></li>
+      <li><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span><b>Accès protégé par code PIN</b> sans connexion Internet permanente</span></li>
+    </ul>
+  </div>
+  <div class="vault__arrow" aria-hidden="true"><span>sauvegarde</span></div>
+  <div class="vault__side">
+    <div class="vault__backup">
+      <p class="vault__label"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M5.5 13l2-8h9l2 8"/><path d="M7 16.5h.01M11 16.5h6"/></svg> Sauvegarde chiffrée</p>
+      <p>Fichier <code>.medbackup</code>, vers l’emplacement de votre choix&nbsp;: clé USB, disque externe.</p>
+    </div>
+    <div class="vault__backup">
+      <p class="vault__label"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></svg> Fiche de secours</p>
+      <p>Conservée à part, hors de l’ordinateur, pour récupérer l’accès et restaurer.</p>
+    </div>
+  </div>
+  <div class="vault__cloud">
+    <p class="vault__label"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.6-7.96A6 6 0 0 1 17.7 9.1 4.5 4.5 0 0 1 17.5 18H7z"/><path d="M4 4l16 16"/></svg> Serveurs de l’éditeur</p>
+    <p>Aucun dossier patient n’y est hébergé.</p>
+  </div>
+</div>
+  </div>
+</section>
+<section class="band band--soft" aria-labelledby="protections-t">
+  <div class="wrap spec spec--top">
+    <div class="spec__copy">
+      <h2 id="protections-t">Ce qui protège vos dossiers.</h2>
+      <dl class="facts">
+        <div><dt>Chiffrement</dt><dd>La base clinique est chiffrée avec SQLCipher. Les documents et pièces jointes gérés par l’application sont chiffrés localement.</dd></div>
+        <div><dt>Code PIN</dt><dd>Le code PIN protège l’accès à l’application. La base clinique et les documents gérés par MedicoApp sont chiffrés localement.</dd></div>
+        <div><dt>Sauvegarde</dt><dd>Le fichier <code>.medbackup</code> est chiffré et authentifié. Le PIN autorise l’export&nbsp;; il n’est pas inscrit dans la sauvegarde.</dd></div>
+        <div><dt>Fiche de secours</dt><dd>À conserver hors de l’ordinateur. Elle sert à récupérer l’accès et à restaurer&nbsp;; elle ne contient pas votre PIN.</dd></div>
+      </dl>
+    </div>
+    <figure class="window"><a class="shot" href="/assets/media/security-backup/security-backup-2400.webp?v=b84d1bfa" data-lightbox data-kind="app" aria-label="Agrandir&nbsp;: Paramètres : création d’une sauvegarde chiffrée protégée par le code PIN et fiche de secours configurée, données fictives."><picture><img src="/assets/media/security-backup/security-backup-1280.webp?v=ebebcdc1" srcset="/assets/media/security-backup/security-backup-800.webp?v=28f2da65 800w, /assets/media/security-backup/security-backup-1280.webp?v=ebebcdc1 1280w, /assets/media/security-backup/security-backup-1600.webp?v=227c0549 1600w, /assets/media/security-backup/security-backup-2400.webp?v=b84d1bfa 2400w" sizes="(min-width: 1100px) 700px, 94vw" width="2400" height="1351" loading="lazy" decoding="async" alt="Paramètres : création d’une sauvegarde chiffrée protégée par le code PIN et fiche de secours configurée, données fictives."></picture></a></figure>
+  </div>
+</section>
+<section class="band" aria-labelledby="offline-t">
+  <div class="wrap duo duo--light">
+    <div>
+      <h2 id="offline-t">Internet coupé, cabinet ouvert.</h2>
+      <p class="lede">L’essai et le travail quotidien se font localement. Vous consultez un dossier, vous rédigez une ordonnance et vous tenez l’agenda sans connexion permanente.</p>
+      <p>Internet sert à installer l’application depuis Microsoft Store, à recevoir les mises à jour et à réaliser quelques opérations externes.</p>
+    </div>
+    <div>
+      <h3>Sauvegarde ou transfert&nbsp;?</h3>
+      <dl class="facts">
+        <div><dt>Sauvegarde .medbackup</dt><dd>Sert à restaurer votre installation.</dd></div>
+        <div><dt>Transfert .medp</dt><dd>Déplace un dossier patient vers une autre installation MedicoApp. Il n’est pas chiffré et ne remplace pas une sauvegarde.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+<section class="band band--soft" aria-labelledby="part-t">
+  <div class="wrap cols cols--2">
+    <div>
+      <h2 id="part-t">Ce qui reste entre vos mains</h2>
+      <ul class="ticks">
+        <li>Protéger l’ordinateur du cabinet et ses accès.</li>
+        <li>Faire des sauvegardes régulières et ranger leur support en lieu sûr.</li>
+        <li>Conserver la fiche de secours hors de l’ordinateur.</li>
+        <li>Décider quel poste de secrétariat est autorisé, et retirer l’autorisation si nécessaire.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Ce que nous ne promettons pas</h2>
+      <ul class="dashes">
+        <li>Une sécurité absolue&nbsp;: aucun logiciel ne peut la garantir.</li>
+        <li>La protection d’un fichier une fois exporté ou imprimé hors de l’application.</li>
+        <li>L’effacement des copies externes et des anciennes sauvegardes quand vous supprimez un élément dans le logiciel.</li>
+        <li>L’effacement à distance des données d’un poste de secrétariat déconnecté.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="band" aria-labelledby="essai-t">
+  <div class="wrap narrow">
+    <h2 id="essai-t">Vos données restent les vôtres, même après l’essai.</h2>
+    <p class="lede">À la fin des 15 jours, aucun patient n’est supprimé. Vos données restent sur votre ordinateur&nbsp;; vous pouvez toujours les consulter, les exporter et les sauvegarder. Une licence est nécessaire pour continuer à créer et à modifier.</p>
+    <p>L’essai démarre localement, sur votre décision, sans envoi automatique d’une demande de licence. Une demande de licence est un fichier chiffré que vous exportez volontairement&nbsp;: elle ne contient aucun dossier patient ni contenu clinique.</p>
+  </div>
+</section>
+<section class="band band--soft" aria-labelledby="perso-t">
+  <div class="wrap narrow">
+    <h2 id="perso-t">Et vos données personnelles&nbsp;?</h2>
+    <p>Les dossiers patients ne sont pas hébergés par l’éditeur. Les informations liées au site, aux échanges avec nous et aux licences sont traitées séparément&nbsp;: elles sont décrites dans la <a href="/confidentialite/">confidentialité du site</a> et la <a href="/confidentialite-application/">confidentialité de l’application</a>.</p>
+    <p>En tant que médecin, vous restez responsable des dossiers de vos patients, de leurs accès, de leurs sauvegardes et des formalités qui s’y appliquent.</p>
+  </div>
+</section>
+<section class="band limit" aria-labelledby="limite-t">
+  <div class="wrap narrow">
+    <h2 id="limite-t">MedicoApp organise. Le médecin décide.</h2>
+    <p class="lede">MedicoApp ne pose pas de diagnostic, ne recommande aucun traitement et n’analyse pas automatiquement les données de vos patients. C’est un choix de conception.</p>
+  </div>
+</section>
+<section class="band band--navy cta" aria-labelledby="cta-t">
+  <div class="wrap cta__in">
+    <div class="cta__copy">
+      <h2 id="cta-t">Essayez MedicoApp dans votre cabinet.</h2>
+      <p>Quinze jours gratuits, sans carte bancaire. L’essai démarre dans l’application, quand vous le décidez.</p>
+    </div>
+    <div class="cta__apps">
+      <div class="cta__app">
+        <img src="/assets/medicoapp-mark.svg" width="48" height="48" alt="">
+        <div><h3>MedicoApp</h3><p>Pour le médecin</p></div>
+        <a class="badge badge--lg" href="https://apps.microsoft.com/detail/9N8M3XHVKM0R" data-store-id="9N8M3XHVKM0R" data-evt="store:medicoapp:cta" rel="noopener" aria-label="Obtenir MedicoApp sur Microsoft Store"><img src="/assets/brand/ms-store-badge-fr.svg" width="161" height="44" loading="lazy" alt="Obtenir sur Microsoft Store"><span class="badge__fallback" aria-hidden="true">Obtenir sur Microsoft Store</span></a>
+      </div>
+      <div class="cta__app cta__app--second">
+        <img src="/assets/medico-secretaire-mark.svg" width="48" height="48" alt="">
+        <div><h3>MedicoSecrétaire</h3><p>Facultatif, pour le poste d’accueil</p></div>
+        <a class="badge badge--lg" href="https://apps.microsoft.com/detail/9P892Z4QJC3L" data-store-id="9P892Z4QJC3L" data-evt="store:secretaire:cta" rel="noopener" aria-label="Obtenir MedicoSecrétaire sur Microsoft Store"><img src="/assets/brand/ms-store-badge-fr.svg" width="161" height="44" loading="lazy" alt="Obtenir sur Microsoft Store"><span class="badge__fallback" aria-hidden="true">Obtenir sur Microsoft Store</span></a>
+      </div>
+      <p class="store-note" data-store-note hidden>MedicoApp s’installe sur un ordinateur Windows. <button type="button" class="linklike" data-copy="https://apps.microsoft.com/detail/9N8M3XHVKM0R" data-evt="copy:medicoapp">Copier le lien</button> <span class="store-note__ok" role="status" aria-live="polite" data-copy-status></span></p>
+    </div>
+    <p class="cta__contact">Une question avant d’essayer&nbsp;? Écrivez à <a href="mailto:contact@medicoapp.ma?subject=Question%20sur%20MedicoApp" data-evt="contact:email:cta">contact@medicoapp.ma</a> ou sur <a href="https://wa.me/212708003429" target="_blank" rel="noopener noreferrer" data-evt="contact:whatsapp:cta">WhatsApp</a>. Merci de ne joindre aucun document médical ni donnée de patient.</p>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__row">
+      <a class="logo logo--light" href="/" aria-label="MedicoApp, retour à l’accueil"><img src="/assets/medicoapp-mark.svg" width="28" height="28" alt=""><span>MedicoApp</span></a>
+      <nav class="foot__nav" aria-label="Pages du site">
+        <a href="/fonctionnalites/">Fonctionnalités</a>
+        <a href="/medicosecretaire/">MedicoSecrétaire</a>
+        <a href="/securite/">Sécurité</a>
+        <a href="/aide/">Aide</a>
+      </nav>
+      <nav class="foot__nav foot__nav--contact" aria-label="Contact">
+        <a href="mailto:contact@medicoapp.ma">contact@medicoapp.ma</a>
+        <a href="mailto:support@medicoapp.ma">support@medicoapp.ma</a>
+        <a href="https://wa.me/212708003429" target="_blank" rel="noopener noreferrer" data-evt="contact:whatsapp:footer">WhatsApp +212 708 003 429</a>
+      </nav>
+    </div>
+    <p class="foot__privacy-note">Pour toute demande de contact ou d’assistance, ne transmettez aucune donnée de patient.</p>
+    <div class="foot__row foot__row--legal">
+      <p>© 2026 LONE STAR SARL. Tous droits réservés.</p>
+      <nav class="foot__nav" aria-label="Informations légales">
+        <a href="/mentions-legales/">Mentions légales</a>
+        <a href="/confidentialite/">Confidentialité du site</a>
+        <a href="/confidentialite-application/">Confidentialité de l’application</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+  <div class="lightbox__bar">
+    <h2 id="lightbox-title">Aperçu de l’application</h2>
+    <button type="button" data-lightbox-zoom aria-pressed="false">Taille réelle</button>
+    <button type="button" data-lightbox-close>Fermer</button>
+  </div>
+  <div class="lightbox__img" tabindex="0"><img id="lightbox-img" alt="" width="1763" height="993"></div>
+  <p class="lightbox__cap" id="lightbox-cap"></p>
+</dialog>
+</body>
+</html>
