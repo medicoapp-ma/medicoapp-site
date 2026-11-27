@@ -86,14 +86,24 @@ window.matchMedia('(min-width: 861px)').addEventListener?.('change', () => close
 // 3. Liens Microsoft Store.
 //    Le HTML contient le lien web (https://apps.microsoft.com/…), qui fonctionne
 //    partout, y compris sans JavaScript et sur téléphone.
-//    Sur Windows, on le remplace par le protocole ms-windows-store:// pour ouvrir
-//    directement la fiche dans l'application Microsoft Store.
-//    Ailleurs, on affiche le message « s'installe sur un ordinateur Windows ».
+//    On Windows, a normal user click requests the native Store. Keep the HTTPS
+//    href for crawlers, modified clicks, copying and browsers without JavaScript.
+//    Explicit web alternatives are available in the footer; no timed fallback.
 // ----------------------------------------------------------------------------
-const isWindows = /Windows NT/i.test(navigator.userAgent);
+const isWindows = /Windows NT/i.test(navigator.userAgent) && !/Android|iPhone|iPad|Windows Phone/i.test(navigator.userAgent);
 for (const link of document.querySelectorAll('a[data-store-id]')) {
   if (isWindows) {
-    // Preserve the HTTPS Store destination, including on Windows.
+    const id = link.dataset.storeId;
+    if (!/^[A-Z0-9]{12}$/.test(id) || link.href !== `https://apps.microsoft.com/detail/${id}`) continue;
+    link.addEventListener('click', (event) => {
+      if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      try {
+        window.location.assign(`ms-windows-store://pdp/?ProductId=${id}`);
+      } catch {
+        window.location.assign(link.href);
+      }
+    });
   } else {
     link.target = '_blank';
     link.rel = 'noopener noreferrer';

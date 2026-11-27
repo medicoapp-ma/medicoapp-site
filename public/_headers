@@ -4,7 +4,7 @@
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()
-  Strict-Transport-Security: max-age=31536000
+  Strict-Transport-Security: max-age=2592000
 
 /assets/*
   Cache-Control: public, max-age=604800, must-revalidate
